@@ -58,13 +58,10 @@
 .main-first a {
     color: rgb(81, 240, 234);
 }
-.hero{
-    background-image: url("newimgg.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.carousel-item img{
     width: 100%;
-    height: 290px;
+    height: 300px;      /* Change height as needed */
+    object-fit: cover;  /* Prevents image stretching */
 }
 .property{
     width: 60%;
@@ -116,19 +113,19 @@
     padding: 6px;
 }
 .location{
-    width: 30%;
+    width: 20%;
 }
 .book{
-    width: 10%;
+    width: 20%;
 }
 .btn{
     height: 40px;
-    width: 80px;
+    width: 100px;
     background-color: aquamarine;
     border-radius: 6px;
     border: none;
     padding: 4px;
-    font-weight: bold;
+    /* font-weight: bold; */
 }
 .ameni{
     width: 100%;
@@ -249,9 +246,6 @@ footer {
         width:90%;
     }
 
-    .hero{
-        height:240px;
-    }
 
     .amenities-text,
     .amenities-info,
@@ -298,7 +292,4 @@ footer {
         width:45%;
     }
 
-    .hero{
-        height:180px;
-    }
 }

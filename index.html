@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Property Details</title>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 
 <body>
@@ -32,15 +33,46 @@
         </div>
     </header>
 
-    <main>
-        <div class="main-first">
-            <a>Home</a> /
-            <a>Mumbai</a> /
-            <span>Nain Paying Guest</span>
+
+    <div class="main-first">
+        <a>Home</a> /
+        <a>Mumbai</a> /
+        <span>Nain Paying Guest</span>
+    </div>
+    <div class="img-class">
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active">
+                </button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1">
+                </button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2">
+                </button>
+            </div>
+            <!-- Slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imgPG.jpg" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="newimgg.webp" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="PGroom.jpg" class="d-block w-100" alt="">
+                </div>
+            </div>
+            <!-- Previous Button -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <!-- Next Button -->
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
         </div>
-
-        <section class="hero"></section>
-
+    </div>
+    <main>
         <div class="property">
             <div class="first-property">
                 <div class="star">
@@ -107,7 +139,8 @@
                 <h1>About the PG</h1>
             </div>
             <div class="ab-page-info">
-                <p><b>Nain Paying Guest</b> offers a comfortable and secure living experience with all the essential modern
+                <p><b>Nain Paying Guest</b> offers a comfortable and secure living experience with all the essential
+                    modern
                     amenities. The property is fully furnished and provides spacious rooms, high-speed Wi-Fi, power
                     backup, CCTV security, housekeeping, and hygienic dining facilities. Located in a prime area of
                     Mumbai, it has easy access to public transport, shopping centers, hospitals, and restaurants.
@@ -148,7 +181,7 @@
         </div>
 
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
